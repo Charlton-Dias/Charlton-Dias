@@ -1,0 +1,47 @@
+name: Update Contribution Graphs
+
+on:
+  schedule:
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-graphs
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      COMBINED_USERS: ${{ secrets.COMBINED_USERS }}
+      START_YEAR: "2021"
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check account list
+        run: |
+          if [ -z "$COMBINED_USERS" ]; then
+            echo "::error::Add a repository secret named COMBINED_USERS with a comma-separated list of GitHub usernames."
+            exit 1
+          fi
+
+      - name: Generate graphs
+        run: npm run generate
+
+      - name: Commit updated graphs
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: Update contribution graphs
+          file_pattern: assets/*.svg
+          commit_user_name: github-actions[bot]
+          commit_user_email: 41898282+github-actions[bot]@users.noreply.github.com

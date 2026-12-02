@@ -1,0 +1,11 @@
+{
+  "name": "ghpf",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "generate": "node scripts/generate-graphs.mjs"
+  }
+}
