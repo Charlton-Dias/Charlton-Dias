@@ -14,11 +14,12 @@ concurrency:
 
 jobs:
   update:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-latestand
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       COMBINED_USERS: ${{ secrets.COMBINED_USERS }}
       START_YEAR: "2021"
+      WRITE_PROFILE_STATS: "false"
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -41,7 +42,7 @@ jobs:
       - name: Commit updated graphs
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: Update contribution graphs
+          commit_message: Updated contribution graphs
           file_pattern: assets/*.svg
           commit_user_name: github-actions[bot]
           commit_user_email: 41898282+github-actions[bot]@users.noreply.github.com

@@ -133,7 +133,7 @@ All of my recent work is private, so some public projects may be old and unmaint
 
 ## Contribution Activity
 
-Combined contribution activity across all of my accounts. Only publicly visible contributions are counted, so private work is not reflected in these totals.
+Combined contribution activity across all accounts. Private items may not be itemized.
 
 <p align="center">
   <img src="./assets/contributions-current.svg" alt="Combined contribution heatmap for the current year" />
@@ -167,11 +167,10 @@ Combined contribution activity across all of my accounts. Only publicly visible 
 ## Stats
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Charlton-Dias&amp;show_icons=true&amp;hide_border=true&amp;include_all_commits=true&amp;show=reviews%2Cprs_merged&amp;theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=Charlton-Dias&amp;show_icons=true&amp;hide_border=true&amp;include_all_commits=true&amp;show=reviews%2Cprs_merged&amp;theme=default" />
-    <img src="https://github-stats-extended.vercel.app/api?username=Charlton-Dias&amp;show_icons=true&amp;hide_border=true&amp;include_all_commits=true&amp;show=reviews%2Cprs_merged&amp;theme=default" alt="GitHub stats" height="165" />
-  </picture>
+  <img src="./assets/profile-stats.svg" alt="Profile stats" />
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Charlton-Dias&amp;hide_border=true&amp;theme=github-dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Charlton-Dias&amp;hide_border=true&amp;theme=default" />
@@ -185,6 +184,10 @@ Combined contribution activity across all of my accounts. Only publicly visible 
     <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Charlton-Dias&amp;layout=compact&amp;hide_border=true&amp;theme=default" />
     <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Charlton-Dias&amp;layout=compact&amp;hide_border=true&amp;theme=default" alt="Top languages" height="165" />
   </picture>
+</p>
+
+<p align="center">
+  <sub>Streak and language cards reflect Charlton-Dias only.</sub>
 </p>
 
 ## Quote

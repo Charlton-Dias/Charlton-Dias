@@ -16,6 +16,9 @@ const TOKEN = process.env.GITHUB_TOKEN ?? process.env.GH_TOKEN ?? "";
 const START_YEAR = Number(process.env.START_YEAR ?? 2021);
 const OUT_DIR = process.env.OUT_DIR ?? "assets";
 const MOCK_FILE = process.env.MOCK_DATA_FILE ?? "";
+const EXTRA_ACTIVITY_FILE = process.env.EXTRA_ACTIVITY_FILE ?? "data/extra-activity.json";
+const WRITE_PROFILE_STATS = (process.env.WRITE_PROFILE_STATS ?? "false").toLowerCase() === "true";
+const PROFILE_STATS_ONLY = (process.env.PROFILE_STATS_ONLY ?? "false").toLowerCase() === "true";
 
 const STYLE = `
 .bg{fill:#ffffff}
@@ -238,6 +241,99 @@ async function collect() {
     throw new Error(`${failures} calendar request(s) failed; aborting so graphs are not committed with missing data`);
   }
   return result;
+}
+
+function aggregateExtraYears(sources) {
+  const years = {};
+  for (const source of Object.values(sources)) {
+    if (!source || typeof source.years !== "object" || source.years === null) continue;
+    for (const [yearKey, entry] of Object.entries(source.years)) {
+      if (!entry || typeof entry !== "object") continue;
+      const year = (years[yearKey] ??= {
+        days: {},
+        totals: { commits: 0, pullRequests: 0, issues: 0, reviews: 0 }
+      });
+      for (const [date, count] of Object.entries(entry.days ?? {})) {
+        const value = Number(count);
+        if (!Number.isFinite(value) || value <= 0) continue;
+        year.days[date] = (year.days[date] ?? 0) + value;
+      }
+      year.totals.commits += Number(entry.totals?.commits) || 0;
+      year.totals.pullRequests += Number(entry.totals?.pullRequests) || 0;
+      year.totals.issues += Number(entry.totals?.issues) || 0;
+      year.totals.reviews += Number(entry.totals?.reviews) || 0;
+    }
+  }
+  return years;
+}
+
+async function loadExtraActivity() {
+  let raw;
+  try {
+    raw = await readFile(EXTRA_ACTIVITY_FILE, "utf8");
+  } catch (error) {
+    if (error.code === "ENOENT") return null;
+    throw new Error("Could not read the extra activity snapshot");
+  }
+  let data;
+  try {
+    data = JSON.parse(raw);
+  } catch {
+    throw new Error("The extra activity snapshot is not valid JSON");
+  }
+  if (data?.version === 1 && typeof data.years === "object" && data.years !== null && !Array.isArray(data.years)) {
+    return { ...data, sourceCount: 1 };
+  }
+  if (data?.version === 2 && typeof data.sources === "object" && data.sources !== null && !Array.isArray(data.sources)) {
+    return {
+      version: 2,
+      years: aggregateExtraYears(data.sources),
+      sourceCount: Object.keys(data.sources).length
+    };
+  }
+  throw new Error("The extra activity snapshot has an unsupported format");
+}
+
+function mergeExtraActivity(result, extra) {
+  if (!extra) return;
+  for (const [yearKey, entry] of Object.entries(extra.years)) {
+    const year = Number(yearKey);
+    if (!Number.isInteger(year) || year < START_YEAR || year > CURRENT_YEAR) continue;
+    const target = result.get(year);
+    if (!target) continue;
+    for (const [date, count] of Object.entries(entry.days ?? {})) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !date.startsWith(`${year}-`)) continue;
+      const value = Number(count);
+      if (!Number.isFinite(value) || value <= 0) continue;
+      target.days.set(date, (target.days.get(date) ?? 0) + value);
+    }
+    if (target.totals) {
+      target.totals.commits += Number(entry.totals?.commits) || 0;
+      target.totals.pullRequests += Number(entry.totals?.pullRequests) || 0;
+      target.totals.issues += Number(entry.totals?.issues) || 0;
+      target.totals.reviews += Number(entry.totals?.reviews) || 0;
+    }
+  }
+}
+
+function summarizeAllTime(dataByYear) {
+  let contributions = 0;
+  const totals = { commits: 0, pullRequests: 0, issues: 0, reviews: 0 };
+  let typeYears = 0;
+  for (const data of dataByYear.values()) {
+    for (const count of data.days.values()) contributions += count;
+    if (data.totals) {
+      typeYears += 1;
+      totals.commits += data.totals.commits;
+      totals.pullRequests += data.totals.pullRequests;
+      totals.issues += data.totals.issues;
+      totals.reviews += data.totals.reviews;
+    }
+  }
+  return {
+    contributions,
+    totals: typeYears === dataByYear.size ? totals : null
+  };
 }
 
 function buildThresholds(counts) {
@@ -478,8 +574,40 @@ function renderTypes(year, data) {
   parts.push(`<text class="text" x="24" y="32" font-size="16" font-weight="700">Activity breakdown</text>`);
   parts.push(`<text class="muted" x="${width - 24}" y="32" text-anchor="end" font-size="16" font-weight="600">${year}</text>`);
   const subtitle = data.totals
-    ? "Combined across all accounts · private contributions may not be itemized"
-    : "Combined across all accounts · type totals populate after the first Update Graphs run";
+    ? "GitHub activity across all accounts · private items may not be itemized"
+    : "GitHub activity · type totals populate after the first Update Graphs run";
+  parts.push(`<text class="muted" x="24" y="52" font-size="11">${escapeXml(subtitle)}</text>`);
+  const cardWidth = 156;
+  const gap = 12;
+  const startX = 24;
+  const cardY = 68;
+  const cardHeight = 56;
+  labels.forEach(([label, value], index) => {
+    const x = startX + index * (cardWidth + gap);
+    parts.push(`<rect class="card" x="${x}" y="${cardY}" width="${cardWidth}" height="${cardHeight}" rx="8"/>`);
+    parts.push(`<text class="muted" x="${x + cardWidth / 2}" y="${cardY + 20}" text-anchor="middle" font-size="10">${escapeXml(label)}</text>`);
+    parts.push(`<text class="text" x="${x + cardWidth / 2}" y="${cardY + 43}" text-anchor="middle" font-size="20" font-weight="700">${value == null ? "-" : formatNumber(value)}</text>`);
+  });
+  parts.push("</svg>");
+  return parts.join("\n");
+}
+
+function renderProfileStats(data) {
+  const width = 880;
+  const height = 150;
+  const labels = [
+    ["Contributions", data.contributions],
+    ["Commits", data.totals?.commits],
+    ["Pull requests", data.totals?.pullRequests],
+    ["Issues", data.totals?.issues],
+    ["Reviews", data.totals?.reviews]
+  ];
+  const parts = [svgOpen(width, height, "Profile stats")];
+  parts.push(`<text class="text" x="24" y="32" font-size="16" font-weight="700">Profile stats</text>`);
+  parts.push(`<text class="muted" x="${width - 24}" y="32" text-anchor="end" font-size="16" font-weight="600">Since ${START_YEAR}</text>`);
+  const subtitle = data.totals
+    ? "Activity across all accounts · private items may not be itemized"
+    : "Activity across all accounts · type totals populate after a full run";
   parts.push(`<text class="muted" x="24" y="52" font-size="11">${escapeXml(subtitle)}</text>`);
   const cardWidth = 156;
   const gap = 12;
@@ -500,19 +628,33 @@ async function main() {
   if (!USERS.length && !MOCK_FILE) throw new Error("COMBINED_USERS is required");
   if (START_YEAR > CURRENT_YEAR) throw new Error("START_YEAR must not be in the future");
   const dataByYear = await collect();
+  const extra = PROFILE_STATS_ONLY || WRITE_PROFILE_STATS ? await loadExtraActivity() : null;
+  mergeExtraActivity(dataByYear, extra);
+  const hasExtra = Boolean(extra?.sourceCount);
+  if (hasExtra) console.log(`Merged ${extra.sourceCount} extra activity source(s).`);
   const current = dataByYear.get(CURRENT_YEAR);
   if (!current) throw new Error("Current year data is missing");
   await mkdir(OUT_DIR, { recursive: true });
   const writes = [];
-  for (const [year, data] of dataByYear) {
-    writes.push(writeFile(path.join(OUT_DIR, `contributions-${year}.svg`), renderHeatmap(year, data)));
+  if (!PROFILE_STATS_ONLY) {
+    for (const [year, data] of dataByYear) {
+      writes.push(writeFile(path.join(OUT_DIR, `contributions-${year}.svg`), renderHeatmap(year, data)));
+    }
+    writes.push(writeFile(path.join(OUT_DIR, "contributions-current.svg"), renderHeatmap(CURRENT_YEAR, current)));
+    writes.push(writeFile(path.join(OUT_DIR, "activity-line-current.svg"), renderLine(CURRENT_YEAR, current)));
+    writes.push(writeFile(path.join(OUT_DIR, "activity-bars-current.svg"), renderBars(CURRENT_YEAR, current)));
+    writes.push(writeFile(path.join(OUT_DIR, "activity-types-current.svg"), renderTypes(CURRENT_YEAR, current)));
   }
-  writes.push(writeFile(path.join(OUT_DIR, "contributions-current.svg"), renderHeatmap(CURRENT_YEAR, current)));
-  writes.push(writeFile(path.join(OUT_DIR, "activity-line-current.svg"), renderLine(CURRENT_YEAR, current)));
-  writes.push(writeFile(path.join(OUT_DIR, "activity-bars-current.svg"), renderBars(CURRENT_YEAR, current)));
-  writes.push(writeFile(path.join(OUT_DIR, "activity-types-current.svg"), renderTypes(CURRENT_YEAR, current)));
+  if (WRITE_PROFILE_STATS) {
+    writes.push(writeFile(path.join(OUT_DIR, "profile-stats.svg"), renderProfileStats(summarizeAllTime(dataByYear))));
+  }
   await Promise.all(writes);
-  console.log(`Generated ${dataByYear.size} yearly heatmaps and 3 current-year activity cards.`);
+  const generated = [];
+  if (!PROFILE_STATS_ONLY) {
+    generated.push(`${dataByYear.size} yearly heatmaps and 3 current-year activity cards`);
+  }
+  if (WRITE_PROFILE_STATS) generated.push("1 profile stats card");
+  console.log(generated.length ? `Generated ${generated.join(", ")}.` : "No assets were written.");
 }
 
 main().catch((error) => {
