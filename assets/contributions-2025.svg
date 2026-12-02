@@ -36,7 +36,7 @@
 <rect class="bg" width="880" height="235" rx="8"/>
 <text class="text" x="24" y="32" font-size="16" font-weight="700">Combined contributions</text>
 <text class="muted" x="856" y="32" text-anchor="end" font-size="16" font-weight="600">2025</text>
-<text class="muted" x="24" y="55" font-size="12">538 total contributions</text>
+<text class="muted" x="24" y="55" font-size="12">537 total contributions</text>
 <text class="muted" x="706" y="55" font-size="10">Less</text>
 <rect x="740" y="46" width="12" height="12" rx="2.5" class="l0"/>
 <rect x="755" y="46" width="12" height="12" rx="2.5" class="l1"/>
@@ -311,7 +311,7 @@
 <rect x="582" y="86" width="12" height="12" rx="2.5" class="l0"><title>2025-09-07: 0 contributions</title></rect>
 <rect x="582" y="101" width="12" height="12" rx="2.5" class="l0"><title>2025-09-08: 0 contributions</title></rect>
 <rect x="582" y="116" width="12" height="12" rx="2.5" class="l2"><title>2025-09-09: 2 contributions</title></rect>
-<rect x="582" y="131" width="12" height="12" rx="2.5" class="l2"><title>2025-09-10: 3 contributions</title></rect>
+<rect x="582" y="131" width="12" height="12" rx="2.5" class="l2"><title>2025-09-10: 2 contributions</title></rect>
 <rect x="582" y="146" width="12" height="12" rx="2.5" class="l3"><title>2025-09-11: 4 contributions</title></rect>
 <rect x="582" y="161" width="12" height="12" rx="2.5" class="l0"><title>2025-09-12: 0 contributions</title></rect>
 <rect x="582" y="176" width="12" height="12" rx="2.5" class="l0"><title>2025-09-13: 0 contributions</title></rect>
@@ -424,5 +424,5 @@
 <rect x="822" y="101" width="12" height="12" rx="2.5" class="l0"><title>2025-12-29: 0 contributions</title></rect>
 <rect x="822" y="116" width="12" height="12" rx="2.5" class="l0"><title>2025-12-30: 0 contributions</title></rect>
 <rect x="822" y="131" width="12" height="12" rx="2.5" class="l0"><title>2025-12-31: 0 contributions</title></rect>
-<text class="muted" x="24" y="213" font-size="10">Type totals populate after the first Update Graphs run</text>
+<text class="muted" x="24" y="213" font-size="10">0 commits · 0 PRs · 0 issues · 0 reviews</text>
 </svg>
