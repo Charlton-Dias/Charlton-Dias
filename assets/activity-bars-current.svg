@@ -36,74 +36,75 @@
 <rect class="bg" width="880" height="240" rx="8"/>
 <text class="text" x="24" y="32" font-size="16" font-weight="700">Weekly activity</text>
 <text class="muted" x="856" y="32" text-anchor="end" font-size="16" font-weight="600">2026</text>
-<text class="muted" x="24" y="55" font-size="12">51 weeks · 670 contributions · avg 13/week</text>
+<text class="muted" x="24" y="55" font-size="12">52 weeks · 671 contributions · avg 13/week</text>
 <line class="gridline" x1="56" y1="204.00" x2="856" y2="204.00"/>
 <text class="muted" x="48" y="207" text-anchor="end" font-size="9">0</text>
 <line class="gridline" x1="56" y1="121.98" x2="856" y2="121.98"/>
 <text class="muted" x="48" y="124.98" text-anchor="end" font-size="9">50</text>
 <line class="gridline" x1="56" y1="88.00" x2="856" y2="88.00"/>
 <text class="muted" x="48" y="91" text-anchor="end" font-size="9">100</text>
-<text class="muted" x="63.84" y="222" text-anchor="middle" font-size="9">Jan</text>
-<text class="muted" x="142.27" y="222" text-anchor="middle" font-size="9">Feb</text>
-<text class="muted" x="205.02" y="222" text-anchor="middle" font-size="9">Mar</text>
-<text class="muted" x="267.76" y="222" text-anchor="middle" font-size="9">Apr</text>
-<text class="muted" x="330.51" y="222" text-anchor="middle" font-size="9">May</text>
-<text class="muted" x="408.94" y="222" text-anchor="middle" font-size="9">Jun</text>
-<text class="muted" x="471.69" y="222" text-anchor="middle" font-size="9">Jul</text>
-<text class="muted" x="534.43" y="222" text-anchor="middle" font-size="9">Aug</text>
-<text class="muted" x="612.86" y="222" text-anchor="middle" font-size="9">Sep</text>
-<text class="muted" x="675.61" y="222" text-anchor="middle" font-size="9">Oct</text>
-<text class="muted" x="754.04" y="222" text-anchor="middle" font-size="9">Nov</text>
-<text class="muted" x="816.78" y="222" text-anchor="middle" font-size="9">Dec</text>
-<rect class="bar" x="57.50" y="204.00" width="12.69" height="1.00" rx="2"><title>Week of 2025-12-28: 0 contributions</title></rect>
-<rect class="bar" x="73.19" y="178.06" width="12.69" height="25.94" rx="2"><title>Week of 2026-01-04: 5 contributions</title></rect>
-<rect class="bar" x="88.87" y="187.60" width="12.69" height="16.40" rx="2"><title>Week of 2026-01-11: 2 contributions</title></rect>
-<rect class="bar" x="104.56" y="187.60" width="12.69" height="16.40" rx="2"><title>Week of 2026-01-18: 2 contributions</title></rect>
-<rect class="bar" x="120.25" y="204.00" width="12.69" height="1.00" rx="2"><title>Week of 2026-01-25: 0 contributions</title></rect>
-<rect class="bar" x="135.93" y="204.00" width="12.69" height="1.00" rx="2"><title>Week of 2026-02-01: 0 contributions</title></rect>
-<rect class="bar" x="151.62" y="204.00" width="12.69" height="1.00" rx="2"><title>Week of 2026-02-08: 0 contributions</title></rect>
-<rect class="bar" x="167.30" y="192.40" width="12.69" height="11.60" rx="2"><title>Week of 2026-02-15: 1 contribution</title></rect>
-<rect class="bar" x="182.99" y="171.19" width="12.69" height="32.81" rx="2"><title>Week of 2026-02-22: 8 contributions</title></rect>
-<rect class="bar" x="198.68" y="173.31" width="12.69" height="30.69" rx="2"><title>Week of 2026-03-01: 7 contributions</title></rect>
-<rect class="bar" x="214.36" y="180.80" width="12.69" height="23.20" rx="2"><title>Week of 2026-03-08: 4 contributions</title></rect>
-<rect class="bar" x="230.05" y="204.00" width="12.69" height="1.00" rx="2"><title>Week of 2026-03-15: 0 contributions</title></rect>
-<rect class="bar" x="245.74" y="173.31" width="12.69" height="30.69" rx="2"><title>Week of 2026-03-22: 7 contributions</title></rect>
-<rect class="bar" x="261.42" y="187.60" width="12.69" height="16.40" rx="2"><title>Week of 2026-03-29: 2 contributions</title></rect>
-<rect class="bar" x="277.11" y="204.00" width="12.69" height="1.00" rx="2"><title>Week of 2026-04-05: 0 contributions</title></rect>
-<rect class="bar" x="292.79" y="204.00" width="12.69" height="1.00" rx="2"><title>Week of 2026-04-12: 0 contributions</title></rect>
-<rect class="bar" x="308.48" y="157.60" width="12.69" height="46.40" rx="2"><title>Week of 2026-04-19: 16 contributions</title></rect>
-<rect class="bar" x="324.17" y="175.59" width="12.69" height="28.41" rx="2"><title>Week of 2026-04-26: 6 contributions</title></rect>
-<rect class="bar" x="339.85" y="204.00" width="12.69" height="1.00" rx="2"><title>Week of 2026-05-03: 0 contributions</title></rect>
-<rect class="bar" x="355.54" y="159.07" width="12.69" height="44.93" rx="2"><title>Week of 2026-05-10: 15 contributions</title></rect>
-<rect class="bar" x="371.23" y="165.53" width="12.69" height="38.47" rx="2"><title>Week of 2026-05-17: 11 contributions</title></rect>
-<rect class="bar" x="386.91" y="204.00" width="12.69" height="1.00" rx="2"><title>Week of 2026-05-24: 0 contributions</title></rect>
-<rect class="bar" x="402.60" y="204.00" width="12.69" height="1.00" rx="2"><title>Week of 2026-05-31: 0 contributions</title></rect>
-<rect class="bar" x="418.28" y="143.72" width="12.69" height="60.28" rx="2"><title>Week of 2026-06-07: 27 contributions</title></rect>
-<rect class="bar" x="433.97" y="135.37" width="12.69" height="68.63" rx="2"><title>Week of 2026-06-14: 35 contributions</title></rect>
-<rect class="bar" x="449.66" y="156.17" width="12.69" height="47.83" rx="2"><title>Week of 2026-06-21: 17 contributions</title></rect>
-<rect class="bar" x="465.34" y="149.59" width="12.69" height="54.41" rx="2"><title>Week of 2026-06-28: 22 contributions</title></rect>
-<rect class="bar" x="481.03" y="204.00" width="12.69" height="1.00" rx="2"><title>Week of 2026-07-05: 0 contributions</title></rect>
-<rect class="bar" x="496.72" y="204.00" width="12.69" height="1.00" rx="2"><title>Week of 2026-07-12: 0 contributions</title></rect>
-<rect class="bar" x="512.40" y="147.17" width="12.69" height="56.83" rx="2"><title>Week of 2026-07-19: 24 contributions</title></rect>
-<rect class="bar" x="528.09" y="180.80" width="12.69" height="23.20" rx="2"><title>Week of 2026-07-26: 4 contributions</title></rect>
-<rect class="bar" x="543.77" y="180.80" width="12.69" height="23.20" rx="2"><title>Week of 2026-08-02: 4 contributions</title></rect>
-<rect class="bar" x="559.46" y="180.80" width="12.69" height="23.20" rx="2"><title>Week of 2026-08-09: 4 contributions</title></rect>
-<rect class="bar" x="575.15" y="204.00" width="12.69" height="1.00" rx="2"><title>Week of 2026-08-16: 0 contributions</title></rect>
-<rect class="bar" x="590.83" y="204.00" width="12.69" height="1.00" rx="2"><title>Week of 2026-08-23: 0 contributions</title></rect>
-<rect class="bar" x="606.52" y="156.17" width="12.69" height="47.83" rx="2"><title>Week of 2026-08-30: 17 contributions</title></rect>
-<rect class="barHot" x="622.21" y="88.00" width="12.69" height="116.00" rx="2"><title>Week of 2026-09-06: 100 contributions</title></rect>
-<rect class="barHot" x="637.89" y="95.18" width="12.69" height="108.82" rx="2"><title>Week of 2026-09-13: 88 contributions</title></rect>
-<rect class="bar" x="653.58" y="110.48" width="12.69" height="93.52" rx="2"><title>Week of 2026-09-20: 65 contributions</title></rect>
-<rect class="bar" x="669.26" y="141.53" width="12.69" height="62.47" rx="2"><title>Week of 2026-09-27: 29 contributions</title></rect>
-<rect class="bar" x="684.95" y="130.64" width="12.69" height="73.36" rx="2"><title>Week of 2026-10-04: 40 contributions</title></rect>
-<rect class="bar" x="700.64" y="149.59" width="12.69" height="54.41" rx="2"><title>Week of 2026-10-11: 22 contributions</title></rect>
-<rect class="bar" x="716.32" y="171.19" width="12.69" height="32.81" rx="2"><title>Week of 2026-10-18: 8 contributions</title></rect>
-<rect class="bar" x="732.01" y="163.82" width="12.69" height="40.18" rx="2"><title>Week of 2026-10-25: 12 contributions</title></rect>
-<rect class="bar" x="747.70" y="160.60" width="12.69" height="43.40" rx="2"><title>Week of 2026-11-01: 14 contributions</title></rect>
-<rect class="bar" x="763.38" y="187.60" width="12.69" height="16.40" rx="2"><title>Week of 2026-11-08: 2 contributions</title></rect>
-<rect class="bar" x="779.07" y="167.32" width="12.69" height="36.68" rx="2"><title>Week of 2026-11-15: 10 contributions</title></rect>
-<rect class="bar" x="794.75" y="165.53" width="12.69" height="38.47" rx="2"><title>Week of 2026-11-22: 11 contributions</title></rect>
-<rect class="bar" x="810.44" y="144.85" width="12.69" height="59.15" rx="2"><title>Week of 2026-11-29: 26 contributions</title></rect>
-<rect class="bar" x="826.13" y="183.91" width="12.69" height="20.09" rx="2"><title>Week of 2026-12-06: 3 contributions</title></rect>
-<rect class="bar" x="841.81" y="204.00" width="12.69" height="1.00" rx="2"><title>Week of 2026-12-13: 0 contributions</title></rect>
+<text class="muted" x="63.69" y="222" text-anchor="middle" font-size="9">Jan</text>
+<text class="muted" x="140.62" y="222" text-anchor="middle" font-size="9">Feb</text>
+<text class="muted" x="202.15" y="222" text-anchor="middle" font-size="9">Mar</text>
+<text class="muted" x="263.69" y="222" text-anchor="middle" font-size="9">Apr</text>
+<text class="muted" x="325.23" y="222" text-anchor="middle" font-size="9">May</text>
+<text class="muted" x="402.15" y="222" text-anchor="middle" font-size="9">Jun</text>
+<text class="muted" x="463.69" y="222" text-anchor="middle" font-size="9">Jul</text>
+<text class="muted" x="525.23" y="222" text-anchor="middle" font-size="9">Aug</text>
+<text class="muted" x="602.15" y="222" text-anchor="middle" font-size="9">Sep</text>
+<text class="muted" x="663.69" y="222" text-anchor="middle" font-size="9">Oct</text>
+<text class="muted" x="740.62" y="222" text-anchor="middle" font-size="9">Nov</text>
+<text class="muted" x="802.15" y="222" text-anchor="middle" font-size="9">Dec</text>
+<rect class="bar" x="57.50" y="204.00" width="12.38" height="1.00" rx="2"><title>Week of 2025-12-28: 0 contributions</title></rect>
+<rect class="bar" x="72.88" y="178.06" width="12.38" height="25.94" rx="2"><title>Week of 2026-01-04: 5 contributions</title></rect>
+<rect class="bar" x="88.27" y="187.60" width="12.38" height="16.40" rx="2"><title>Week of 2026-01-11: 2 contributions</title></rect>
+<rect class="bar" x="103.65" y="187.60" width="12.38" height="16.40" rx="2"><title>Week of 2026-01-18: 2 contributions</title></rect>
+<rect class="bar" x="119.04" y="204.00" width="12.38" height="1.00" rx="2"><title>Week of 2026-01-25: 0 contributions</title></rect>
+<rect class="bar" x="134.42" y="204.00" width="12.38" height="1.00" rx="2"><title>Week of 2026-02-01: 0 contributions</title></rect>
+<rect class="bar" x="149.81" y="204.00" width="12.38" height="1.00" rx="2"><title>Week of 2026-02-08: 0 contributions</title></rect>
+<rect class="bar" x="165.19" y="192.40" width="12.38" height="11.60" rx="2"><title>Week of 2026-02-15: 1 contribution</title></rect>
+<rect class="bar" x="180.58" y="171.19" width="12.38" height="32.81" rx="2"><title>Week of 2026-02-22: 8 contributions</title></rect>
+<rect class="bar" x="195.96" y="173.31" width="12.38" height="30.69" rx="2"><title>Week of 2026-03-01: 7 contributions</title></rect>
+<rect class="bar" x="211.35" y="180.80" width="12.38" height="23.20" rx="2"><title>Week of 2026-03-08: 4 contributions</title></rect>
+<rect class="bar" x="226.73" y="204.00" width="12.38" height="1.00" rx="2"><title>Week of 2026-03-15: 0 contributions</title></rect>
+<rect class="bar" x="242.12" y="173.31" width="12.38" height="30.69" rx="2"><title>Week of 2026-03-22: 7 contributions</title></rect>
+<rect class="bar" x="257.50" y="187.60" width="12.38" height="16.40" rx="2"><title>Week of 2026-03-29: 2 contributions</title></rect>
+<rect class="bar" x="272.88" y="204.00" width="12.38" height="1.00" rx="2"><title>Week of 2026-04-05: 0 contributions</title></rect>
+<rect class="bar" x="288.27" y="204.00" width="12.38" height="1.00" rx="2"><title>Week of 2026-04-12: 0 contributions</title></rect>
+<rect class="bar" x="303.65" y="157.60" width="12.38" height="46.40" rx="2"><title>Week of 2026-04-19: 16 contributions</title></rect>
+<rect class="bar" x="319.04" y="175.59" width="12.38" height="28.41" rx="2"><title>Week of 2026-04-26: 6 contributions</title></rect>
+<rect class="bar" x="334.42" y="204.00" width="12.38" height="1.00" rx="2"><title>Week of 2026-05-03: 0 contributions</title></rect>
+<rect class="bar" x="349.81" y="159.07" width="12.38" height="44.93" rx="2"><title>Week of 2026-05-10: 15 contributions</title></rect>
+<rect class="bar" x="365.19" y="165.53" width="12.38" height="38.47" rx="2"><title>Week of 2026-05-17: 11 contributions</title></rect>
+<rect class="bar" x="380.58" y="204.00" width="12.38" height="1.00" rx="2"><title>Week of 2026-05-24: 0 contributions</title></rect>
+<rect class="bar" x="395.96" y="204.00" width="12.38" height="1.00" rx="2"><title>Week of 2026-05-31: 0 contributions</title></rect>
+<rect class="bar" x="411.35" y="143.72" width="12.38" height="60.28" rx="2"><title>Week of 2026-06-07: 27 contributions</title></rect>
+<rect class="bar" x="426.73" y="135.37" width="12.38" height="68.63" rx="2"><title>Week of 2026-06-14: 35 contributions</title></rect>
+<rect class="bar" x="442.12" y="156.17" width="12.38" height="47.83" rx="2"><title>Week of 2026-06-21: 17 contributions</title></rect>
+<rect class="bar" x="457.50" y="149.59" width="12.38" height="54.41" rx="2"><title>Week of 2026-06-28: 22 contributions</title></rect>
+<rect class="bar" x="472.88" y="204.00" width="12.38" height="1.00" rx="2"><title>Week of 2026-07-05: 0 contributions</title></rect>
+<rect class="bar" x="488.27" y="204.00" width="12.38" height="1.00" rx="2"><title>Week of 2026-07-12: 0 contributions</title></rect>
+<rect class="bar" x="503.65" y="147.17" width="12.38" height="56.83" rx="2"><title>Week of 2026-07-19: 24 contributions</title></rect>
+<rect class="bar" x="519.04" y="180.80" width="12.38" height="23.20" rx="2"><title>Week of 2026-07-26: 4 contributions</title></rect>
+<rect class="bar" x="534.42" y="180.80" width="12.38" height="23.20" rx="2"><title>Week of 2026-08-02: 4 contributions</title></rect>
+<rect class="bar" x="549.81" y="180.80" width="12.38" height="23.20" rx="2"><title>Week of 2026-08-09: 4 contributions</title></rect>
+<rect class="bar" x="565.19" y="204.00" width="12.38" height="1.00" rx="2"><title>Week of 2026-08-16: 0 contributions</title></rect>
+<rect class="bar" x="580.58" y="204.00" width="12.38" height="1.00" rx="2"><title>Week of 2026-08-23: 0 contributions</title></rect>
+<rect class="bar" x="595.96" y="156.17" width="12.38" height="47.83" rx="2"><title>Week of 2026-08-30: 17 contributions</title></rect>
+<rect class="barHot" x="611.35" y="88.00" width="12.38" height="116.00" rx="2"><title>Week of 2026-09-06: 100 contributions</title></rect>
+<rect class="barHot" x="626.73" y="95.18" width="12.38" height="108.82" rx="2"><title>Week of 2026-09-13: 88 contributions</title></rect>
+<rect class="bar" x="642.12" y="110.48" width="12.38" height="93.52" rx="2"><title>Week of 2026-09-20: 65 contributions</title></rect>
+<rect class="bar" x="657.50" y="141.53" width="12.38" height="62.47" rx="2"><title>Week of 2026-09-27: 29 contributions</title></rect>
+<rect class="bar" x="672.88" y="130.64" width="12.38" height="73.36" rx="2"><title>Week of 2026-10-04: 40 contributions</title></rect>
+<rect class="bar" x="688.27" y="149.59" width="12.38" height="54.41" rx="2"><title>Week of 2026-10-11: 22 contributions</title></rect>
+<rect class="bar" x="703.65" y="171.19" width="12.38" height="32.81" rx="2"><title>Week of 2026-10-18: 8 contributions</title></rect>
+<rect class="bar" x="719.04" y="163.82" width="12.38" height="40.18" rx="2"><title>Week of 2026-10-25: 12 contributions</title></rect>
+<rect class="bar" x="734.42" y="160.60" width="12.38" height="43.40" rx="2"><title>Week of 2026-11-01: 14 contributions</title></rect>
+<rect class="bar" x="749.81" y="187.60" width="12.38" height="16.40" rx="2"><title>Week of 2026-11-08: 2 contributions</title></rect>
+<rect class="bar" x="765.19" y="167.32" width="12.38" height="36.68" rx="2"><title>Week of 2026-11-15: 10 contributions</title></rect>
+<rect class="bar" x="780.58" y="165.53" width="12.38" height="38.47" rx="2"><title>Week of 2026-11-22: 11 contributions</title></rect>
+<rect class="bar" x="795.96" y="144.85" width="12.38" height="59.15" rx="2"><title>Week of 2026-11-29: 26 contributions</title></rect>
+<rect class="bar" x="811.35" y="183.91" width="12.38" height="20.09" rx="2"><title>Week of 2026-12-06: 3 contributions</title></rect>
+<rect class="bar" x="826.73" y="192.40" width="12.38" height="11.60" rx="2"><title>Week of 2026-12-13: 1 contribution</title></rect>
+<rect class="bar" x="842.12" y="204.00" width="12.38" height="1.00" rx="2"><title>Week of 2026-12-20: 0 contributions</title></rect>
 </svg>
